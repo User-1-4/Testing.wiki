@@ -1,0 +1,1 @@
+platform and feature testing page is ready for action
